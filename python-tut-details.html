@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+      <title>Tutorials</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="stylesheet" href="css/font-awesome.css">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="css/TutMall.css">
+      <link rel="stylesheet" href="css/responsive.css">
+      <link rel="stylesheet" class="js-color-style" href="css/colors/color-1.css">
+
+     
+      
+</head>
+<body>
+    <!--page loader start-->
+      <div class="page-loader js-page-loader">
+        <div></div>
+      </div>
+    <!--page loader end-->
+
+
+    <!-- main start-->
+<div class="main-wrapper">
+
+     <!-- header start-->
+  <header class="header">
+    <div class="container">
+      <div class="header-main d-flex justify-content-between align-items-center">
+        <div class="header-logo">
+          <a href="TutMall.html"><span>Tut</span>Mall</a>
+        </div>
+        <button type="button" class="hamburger-btn js-header-menu-toggler">
+          <span></span>
+        </button>
+        <div class="header-backdrop js-header-backdrop"></div>
+        <nav class="header-menu js-header-menu ">
+          <button type="button" class="header-close-btn js-header-menu-toggler">
+            <i class="fas fa-times"></i>
+          </button>
+          <ul class="menu">
+            <li class="menu-items"><a href="TutMall.html">Home</a></li>
+            <li class="menu-items menu-items-child">
+              <a href="#" class="js-sub">Courses <i class="fas fa-chevron-down"></i></a>
+              <ul class="sub-menu js-sub-menu">
+                  <li class="sub-menu-items"><a href="tutorials.html">tutorials</a></li>
+                  <li class="sub-menu-items"><a href="tutorial-details.html">tutorial details</a></li>
+              </ul>
+            </li>
+            <li class="menu-items menu-items-child">
+              <a href="#" class="js-sub">pages <i class="fas fa-chevron-down"></i></a>
+              <ul class="sub-menu js-sub-menu">
+                  <li class="sub-menu-items"><a href="log-in.html">log in</a></li>
+                  <li class="sub-menu-items"><a href="sign-up.html">sign up</a></li>
+              </ul>
+            </li>
+            <li class="menu-items"><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!--end of header-->
+
+  <!--breadcrumb start-->
+
+  <div class="breadcrumb-nav">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="TutMall.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="tutorials.html">tutorials</a></li>    
+          <li class="breadcrumb-item active" aria-current="page">Python tutorial</li>
+        </ol>
+      </nav>
+    </div>  
+  </div>
+
+<!--breadcrumb end-->
+
+
+
+
+<!-- tutorial details start -->
+
+<div class="tutorial-details section-padding">
+
+  <div class="container">
+    <div class="row">
+
+      <div class="col-lg-8">
+
+        <!-- tutorial header start -->
+          <div class="tuts-header box">
+            <h2 class=""text-capitalize>Learn Python</h2>
+            <ul>
+              <li>Tutorial Viewed -<span>2000 times</span></li>
+              <li>Created by - <span>Copyright ©2022 MOXIEDECK SOFTWARE Pvt.Ltd. All Rights Reserved.</span></li>
+              <li>updated on - <span>25/03/2022</span></li>
+              <li>Suggested editors - <span>Visual studio code,Atom,notepad++</span></li>
+            </ul>
+          </div>
+        <!-- tutorial header end-->
+
+        <!-- tutorial tab start -->
+          <nav class="tut-tabs">
+            <div class="nav nav-tabs border-0" id="nav-tab" role="tablist">
+              <button class="nav-link active" id="tut-roadmap-tab" data-bs-toggle="tab" data-bs-target="#tut-roadmap" type="button" role="tab" aria-controls="tut-roadmap" aria-selected="true">tutorial roadmap</button>
+              <button class="nav-link" id="tut-description-tab" data-bs-toggle="tab" data-bs-target="#tut-description" type="button" role="tab" aria-controls="tut-description" aria-selected="false">description</button>
+              <button class="nav-link" id="tut-references-tab" data-bs-toggle="tab" data-bs-target="#tut-references" type="button" role="tab" aria-controls="tut-references" aria-selected="false">references</button>
+              <button class="nav-link" id="tut-videos-tab" data-bs-toggle="tab" data-bs-target="#tut-videos" type="button" role="tab" aria-controls="tut-videos" aria-selected="false">Videos</button>
+            </div>
+          </nav>
+        <!-- tutorial tab end -->
+
+        <!-- tab pen start -->
+
+          <div class="tab-content" id="nav-tabContent">
+               
+            <!-- tut roadmap start -->
+              <div class="tab-pane fade show active" id="tut-roadmap" role="tabpanel" aria-labelledby="tut-roadmap-tab">
+            
+                <div class="tut-roadmap box">
+                  <h3 class="text-capitalize">tutorial roadmap</h3>
+
+                  <!-- accordion start-->
+                    <div class="accordion" id="accordion">
+
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-1">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-1" aria-expanded="true" aria-controls="collapse-1">
+                                Introduction to Python
+                              </button>
+                            </h2>
+
+                            <div id="collapse-1" class="accordion-collapse collapse show" aria-labelledby="heading-1" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                  <i class="fas fa-play-circle"></i>
+                                    <a href="java-tut.html">History</a> 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Why Python
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Python Editors
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    My First Program in python
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Features of Python
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Comments in Python
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+              
+                        <!-- accordion item end-->
+
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-2">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-2" aria-expanded="false" aria-controls="collapse-2">
+                                Data Types
+                              </button>
+                            </h2>
+
+                            <div id="collapse-2" class="accordion-collapse collapse" aria-labelledby="heading-2" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Types and examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-3">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-3" aria-expanded="false" aria-controls="collapse-3">
+                                Variables
+                              </button>
+                            </h2>
+
+                            <div id="collapse-3" class="accordion-collapse collapse" aria-labelledby="heading-3" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction and syntax
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Types and uses
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-4">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-4" aria-expanded="false" aria-controls="collapse-4">
+                                Constants
+                              </button>
+                            </h2>
+
+                            <div id="collapse-4" class="accordion-collapse collapse" aria-labelledby="heading-4" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Constants in python
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Identifiers
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Indentation
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Operators, Types and Examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-5">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-5" aria-expanded="false" aria-controls="collapse-5">
+                               Conditional and Looping Statements
+                              </button>
+                            </h2>
+
+                            <div id="collapse-5" class="accordion-collapse collapse" aria-labelledby="heading-5" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    if, if..else 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    if..elif..else
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Nested..if
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    while-loop
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                   for-loop
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                   range() function
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                   Nested for-loop
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                   Nested while-loop
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                   Loop Control Statements
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                   Reserved words in python
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-6">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-6" aria-expanded="false" aria-controls="collapse-6">
+                                String in Python
+                              </button>
+                            </h2>
+
+                            <div id="collapse-6" class="accordion-collapse collapse" aria-labelledby="heading-6" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Declaration and syntax
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Methods, Manipulation and examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                           <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-7">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-7" aria-expanded="false" aria-controls="collapse-7">
+                                Lists
+                              </button>
+                            </h2>
+
+                            <div id="collapse-7" class="accordion-collapse collapse" aria-labelledby="heading-7" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Declaration and syntax
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Methods and examples
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Access, Change, Insert, Add, Remove List Items
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Loop Lists
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Sort, Copy, Join Lists
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Lists Methods
+                                  </li>
+
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-8">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-8" aria-expanded="false" aria-controls="collapse-8">
+                                Python Tuples
+                              </button>
+                            </h2>
+
+                            <div id="collapse-8" class="accordion-collapse collapse" aria-labelledby="heading-8" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction  
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Create, Access tuple items
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Tuple Constructor
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Update, Unpack, Join tuples
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Touple Loops
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Touple Methods
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-9">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-9" aria-expanded="false" aria-controls="collapse-9">
+                                Python Dictionary
+                              </button>
+                            </h2>
+
+                            <div id="collapse-9" class="accordion-collapse collapse" aria-labelledby="heading-9" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction  
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Syntax, Length, and type() 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Accessing, Changing, Add, Remove Dictionary Items
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Loops In Dictionary
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Copy Dictionary
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Nested Dictionary
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Dictionary Methods
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-10">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-10" aria-expanded="false" aria-controls="collapse-10">
+                                Classes and Objects
+                              </button>
+                            </h2>
+
+                            <div id="collapse-10" class="accordion-collapse collapse" aria-labelledby="heading-10" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction to Classes and Objects 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Declaration and Initialization
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Examples and uses
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-11">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-11" aria-expanded="false" aria-controls="collapse-11">
+                                Methods,Method Oveloading and Overriding
+                              </button>
+                            </h2>
+
+                            <div id="collapse-11" class="accordion-collapse collapse" aria-labelledby="heading-11" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Declaration and Initialization
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Examples and uses
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-12">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-12" aria-expanded="false" aria-controls="collapse-12">
+                                Final Variable/Method/Class
+                              </button>
+                            </h2>
+
+                            <div id="collapse-12" class="accordion-collapse collapse" aria-labelledby="heading-12" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Declaration and Initialization
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Examples and uses
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-13">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-13" aria-expanded="false" aria-controls="collapse-13">
+                                Access Modifiers
+                              </button>
+                            </h2>
+
+                            <div id="collapse-13" class="accordion-collapse collapse" aria-labelledby="heading-13" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Types and uses
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-14">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-14" aria-expanded="false" aria-controls="collapse-14">
+                                Constructor and Constructor Overloading
+                              </button>
+                            </h2>
+
+                            <div id="collapse-14" class="accordion-collapse collapse" aria-labelledby="heading-14" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Declaration,Initialization
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Examples and applications
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-15">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-15" aria-expanded="false" aria-controls="collapse-15">
+                                Java Packages
+                              </button>
+                            </h2>
+
+                            <div id="collapse-15" class="accordion-collapse collapse" aria-labelledby="heading-15" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                   Types and examples
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Advantages
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-16">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-16" aria-expanded="false" aria-controls="collapse-16">
+                                Encapsulation
+                              </button>
+                            </h2>
+
+                            <div id="collapse-16" class="accordion-collapse collapse" aria-labelledby="heading-16" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Examples and advantages
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-17">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-17" aria-expanded="false" aria-controls="collapse-17">
+                                Polymorphism
+                              </button>
+                            </h2>
+
+                            <div id="collapse-17" class="accordion-collapse collapse" aria-labelledby="heading-17" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Examples and advantages
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-18">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-18" aria-expanded="false" aria-controls="collapse-18">
+                                Inheritance
+                              </button>
+                            </h2>
+
+                            <div id="collapse-18" class="accordion-collapse collapse" aria-labelledby="heading-18" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Types and examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-19">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-19" aria-expanded="false" aria-controls="collapse-19">
+                                Interfaces
+                              </button>
+                            </h2>
+
+                            <div id="collapse-19" class="accordion-collapse collapse" aria-labelledby="heading-19" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Types and examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-20">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-20" aria-expanded="false" aria-controls="collapse-20">
+                                Abstract and Methods
+                              </button>
+                            </h2>
+
+                            <div id="collapse-20" class="accordion-collapse collapse" aria-labelledby="heading-20" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Types and examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-21">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-21" aria-expanded="false" aria-controls="collapse-21">
+                                Abstract and Methods
+                              </button>
+                            </h2>
+
+                            <div id="collapse-21" class="accordion-collapse collapse" aria-labelledby="heading-21" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Introduction 
+                                  </li>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    Methods and examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                    </div>
+                  <!-- accordion end-->
+                </div>
+              </div>
+            <!-- tut roadmap end -->
+          </div>
+        <!-- tab pen end -->
+      </div>
+
+      <div class="col-lg-4">
+          <!-- tutorial sidebar start-->
+            <div class="tut-sidebar box">
+          
+            </div>
+          <!-- tutorial sidebar end-->
+      </div>
+    
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<!-- tutorial details end -->
+
+  <!-- footer start -->
+  <footer class="footer">
+    <div class="footer-top">
+        <div class="container">
+          <div class="row">
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3 class="footer-logo"><span>Tut</span>Mall</h3>
+                    <ul>
+                        <li><a href="#">about</a></li>
+                        <li><a href="#">what we offer</a></li>
+                        <li><a href="#">careers</a></li>
+                        <li><a href="#">certifictes</a></li>
+                        <li><a href="#">blog</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>Learning</h3>
+                    <ul>
+                      <li><a href="#">get the app</a></li>
+                      <li><a href="#">testimonials</a></li>
+                      <li><a href="#">pricing</a></li>
+                      <li><a href="#">faq</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>more</h3>
+                    <ul>
+                      <li><a href="">become a tutorial creater</a></li>
+                      <li><a href="">training webinars</a></li>
+                      <li><a href="">webinars</a></li>
+                      <li><a href="">help and support</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>get in touch</h3>
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook social-icon"></i>facebook</a></li>
+                    <li><a href="#"><i class="fab fa-twitter social-icon"></i>twitter</a></li>
+                    <li><a href="#"><i class="fab fa-instagram social-icon"></i>instagram</a></li>
+                    <li><a href="#"><i class="fab fa-youtube social-icon"></i>youtube</a></li>
+                    <li><a href="#"><i class="fab fa-linkedin social-icon"></i>linkedin</a></li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+        </div>         
+    </div>
+
+    <!-- footer-top end-->
+
+    <!-- footer-bottom start-->
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="m-0 py-4 text-center">Copyright &copy;2022 MOXIEDECK SOFTWARE Pvt.Ltd. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- footer-bottom end-->
+
+</div>
+    <!-- main end-->
+
+    <!--style switcher start-->
+
+  <div class="style-switcher js-style-switcher">
+    <div class="style-switcher-toggler js-style-switcher-toggler">
+      <i class="fas fa-cog"></i>
+    </div>
+    <h3>Style switcher</h3>
+    <div class="style-switcher-item">
+      <p class"mb-2>Theme Colors</p>
+      <!-- theme colors-->
+        <div class="theme-colors js-theme-colors">
+            <button type="button" data-js-theme-color="color-1" class="js-theme-color-item color-1">
+            </button>
+            <button type="button" data-js-theme-color="color-2" class="js-theme-color-item color-2">
+            </button>
+            <button type="button" data-js-theme-color="color-3" class="js-theme-color-item color-3">
+            </button>
+            <button type="button" data-js-theme-color="color-4" class="js-theme-color-item color-4">
+            </button>
+            <button type="button" data-js-theme-color="color-5" class="js-theme-color-item color-5">
+            </button>
+        </div>
+    </div>
+    <div class="style-switcher-item">
+      <div class="form-check form-switch">
+        <input class="form-check-input js-dark-mode" type="checkbox" role="switch" id="dark-mode">
+        <label class="form-check-label" for="dark-mode">Dark Mode</label>
+      </div>
+    </div>
+      
+    <div class="style-switcher-item">
+      <div class="form-check form-switch">
+        <input class="form-check-input js-glass-effect" type="checkbox" role="switch" id="glass-effect">
+        <label class="form-check-label" for="glass-effect">Glass Effect</label>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>  
+  <script src="js/TutMall.js"></script>
+</body>
+</html>

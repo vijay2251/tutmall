@@ -1,0 +1,2368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+      <title>Tutorials</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="stylesheet" href="css/font-awesome.css">
+      <link rel="stylesheet" href="css/bootstrap.min.css">
+      <link rel="stylesheet" href="css/TutMall.css">
+      <link rel="stylesheet" href="css/responsive.css">
+      <link rel="stylesheet" class="js-color-style" href="css/colors/color-1.css">     
+</head>
+<body>
+  <!--page loader start-->
+      <div class="page-loader js-page-loader">
+        <div></div>
+      </div>
+  <!--page loader end-->
+
+    <!-- main start-->
+<div class="main-wrapper">
+
+     <!-- header start-->
+  <header class="header">
+    <div class="container">
+      <div class="header-main d-flex justify-content-between align-items-center">
+        <div class="header-logo">
+          <a href="TutMall.html"><span>Tut</span>Mall</a>
+        </div>
+        <button type="button" class="hamburger-btn js-header-menu-toggler">
+          <span></span>
+        </button>
+        <div class="header-backdrop js-header-backdrop"></div>
+        <nav class="header-menu js-header-menu ">
+          <button type="button" class="header-close-btn js-header-menu-toggler">
+            <i class="fas fa-times"></i>
+          </button>
+          <ul class="menu">
+            <li class="menu-items"><a href="TutMall.html">Home</a></li>
+            <li class="menu-items menu-items-child">
+              <a href="#" class="js-sub">Courses <i class="fas fa-chevron-down"></i></a>
+              <ul class="sub-menu js-sub-menu">
+                  <li class="sub-menu-items"><a href="tutorials.html">tutorials</a></li>
+                  <li class="sub-menu-items"><a href="tutorial-details.html">tutorial details</a></li>
+              </ul>
+            </li>
+            <li class="menu-items menu-items-child">
+              <a href="#" class="js-sub">pages <i class="fas fa-chevron-down"></i></a>
+              <ul class="sub-menu js-sub-menu">
+                  <li class="sub-menu-items"><a href="log-in.html">log in</a></li>
+                  <li class="sub-menu-items"><a href="sign-up.html">sign up</a></li>
+              </ul>
+            </li>
+            <li class="menu-items"><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!--end of header-->
+
+  <div class="breadcrumb-nav">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="TutMall.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="tutorial-details.html">Tutorial Details</a></li>
+          <li class="breadcrumb-item active" aria-current="page">java tutorial</li>
+        </ol>
+      </nav>
+    </div>  
+  </div>
+
+
+
+  <!-- java tuts section start chap-1-->
+    <section class="java-tut-sec section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 col-md-12 col-sm-12">
+            <div class="tut-java-begin box">
+                <h3 class="text-center">Introduction to Java Programming</h3><hr>
+
+                <!--java chap-1 start-->
+                  <div class="chap-1-java">
+                      <h5>Introduction :</h5>
+                      <p>Object-oriented programming has several advantages over procedural programming :<br>
+                        •	  OOP is faster and easier to execute<br>
+                        •	  OOP provides a clear structure for the programs<br>
+                        •	  OOP helps to keep the Java code DRY "Don't Repeat Yourself", and makes the code easier to maintain, modify and debug<br>
+                        •	  OOP makes it possible to create full reusable applications with less <br>
+                        •	  code and shorter development time<br>
+                      </p>
+                  </div>
+                
+                  <div class="chap-1-java">
+                    <h5>history :</h5>
+                    <p>JAVA was developed by James Gosling at Sun Microsystems Inc in the year 1991, 
+                        later acquired by Oracle Corporation. 
+                        It is a simple programming language. Java makes writing, compiling, and debugging programming easy. 
+                        It helps to create reusable code and modular programs.
+                    </p>
+                  </div>
+                
+                  <div class="chap-1-java">
+                    <h5>used for :</h5>
+                    <p> •	Mobile applications (specially Android apps) <br>
+                        •	Desktop applications <br>
+                        •	Web applications <br>
+                        •	Web servers and application servers <br>
+                        •	Games <br>
+                        •	Database connection                     
+                    </p>
+                  </div>
+                
+                  <div class="chap-1-java">
+                      <h5>syntax :</h5>
+                     
+                      <pre>         public class Main
+                        {
+                          public static void main(String[] args) 
+                          {
+                            System.out.println("Hello World");
+                          }
+                        }                                      
+                      </pre>                                  
+                  </div>
+                <!--java chap-1 end-->              
+            </div>
+          </div>
+        </div>
+      </div>      
+    </section>
+<!-- java tuts section end chap-1-->
+
+<!--*******************************chap-2 start***********************************-->
+
+<!-- java tuts section start chap-2-->
+<section class="java-tut-sec section-padding" id="ja-comment">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center" >Comments in Java</h3><hr>
+
+            <!--java chap-2 start-->
+              <div class="chap-2-java">
+                  <h5 ><mark>Comments </mark>:</h5>
+                  <p> The Java comments are the statements in a program 
+                      that are not executed by the compiler and interpreter.
+                      The Java comments are the statements in a program that are not executed by the compiler and interpreter.
+                      Comments are used to make the program more readable by adding the     
+                      details of the code.<br><br>
+                      ● It makes easy to maintain the code and to find the errors easily.<br>
+                      ● The comments can be used to provide information or explanation about the variable, method, class, or any statement.<br>
+                      ● It can also be used to prevent the execution of program code while testing the alternative code.
+
+                  </p>
+              </div>
+            
+              <div class="chap-2-java">
+                <h5>There are two types of comments in Java. :</h5>
+                <p>
+                    1.	Single-Line Comment<br>
+                    2.	Multi-Line Comment                   
+                </p>
+              </div>
+            
+              <div class="chap-2-java">
+                <h5>Java Single Line Comment:</h5>
+                <p> The single-line comment is used to comment only one line of the code. 
+                  It is the widely used and easiest way of commenting the statements.
+                  Single line comments starts with two forward slashes (//).<br>
+                  ● <strong>Note :</strong>  Any text in front of // is not executed by Java.                              
+                </p>
+              </div>
+
+              <div class="chap-2-java">
+                <h5>Java Multi Line Comment:</h5>
+                <p> The multi-line comment is used to comment multiple lines of code. 
+                  It can be used to explain a complex code snippet or to comment multiple 
+                  lines of code at a time (as it will be difficult to use single-line comments there).<br>
+                  ● <strong>Note :</strong> Multi-line comments are placed between /* and */. 
+                                            Any text between /* and */ is not executed by Java.                             
+                </p>
+              </div>
+            
+            
+              <div class="chap-2-java">
+                  <h5>syntax :</h5>                 
+                  <pre>        
+                    /*------ This is multi-line comment ------*/                   
+                  </pre>                                  
+              </div>
+            <!--java chap-2 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-2-->
+
+<!--******************************chap-2 end*************************************-->
+
+<!--*******************************chap-3 start***********************************-->
+
+<!-- java tuts section start chap-3-->
+<section class="java-tut-sec section-padding" id="ja-variables">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Variables</h3><hr>
+
+            <!--java chap-3 start-->
+              <div class="chap-3-java">
+                  <h5><mark>Introduction</mark>:</h5>
+                  <p> Variable in Java is a data container that saves the data values during Java program execution. 
+                    Every variable is assigned a data type that designates the type and quantity 
+                    of value it can hold. Variable is a memory location name of the data.<br><br>
+                    A variable is a name given to a memory location. It is the basic unit of storage in a program.                     
+                  </p>
+              </div>
+            
+              <div class="chap-3-java">
+                <h5>syntax :</h5>                
+                <pre>
+                  datatype variable_name=value;
+                </pre>     
+              </div>
+            
+              <div class="chap-3-java">
+                <h5>Types of Variables in Java :</h5>
+                <p>  ●	Local Variables  <br>
+                     ●	Instance Variables <br>
+                     ●	Static Variables                                        
+                </p>
+              </div>
+
+              <div class="chap-3-java">
+                  <h5> &#10112;          Local Variables :</h5>
+                  <p>   
+                      A local variable in Java is a variable that's declared within the body of a method.
+                      Then you can use the variable only within that method. 
+                      Other methods in the class aren't even aware that the variable exists.
+                      If we are declaring a local variable then we should initialize it within the block before using it.                           
+                  </p>
+              </div>
+
+              <div class="chap-3-java">
+                <h5>Example :</h5>                
+                <pre>
+                  public class Cat
+                  {
+                    public void putAge()
+                    {
+                      int age = 0; //local variable
+                      age = age + 6;
+                      System.out.println("Cat age is : " + age);
+                    }
+                        public static void main(String args[])
+                        {
+                            Cat c = new Cat();
+                            c.putAge();
+                        }
+                    }
+                </pre>     
+              </div>
+
+              <div class="chap-3-java">
+                <h5>&#10113;         Instance Variables:</h5>
+                <p> 
+                    Instance variables are non-static variables and are declared in a class outside any method, constructor, or block.<br> 
+                    As instance variables are declared in a class, 
+                    these variables are created when an object of the class is created and destroyed when the object is destroyed.                                                
+                </p>
+              </div>
+
+              <div class="chap-3-java">
+                <h5>Declaration :</h5>
+                <pre>
+                    class Taxes
+                    {
+                    int total; //Total is an Instance variable
+                    /*...*/
+                    }                  
+                </pre>
+              </div>
+
+              <div class="chap-3-java">
+                <h5>Example:</h5>
+                <pre>  
+                    public class Record{
+
+                        public String name;// this instance variable is visible for any child class.
+                    
+                        private int age;// this instance age variable is visible in Record class only.
+                    
+                        public Record (String RecName)
+                        {
+                            name = RecName;
+                        }
+                    
+                        public void setAge(int RecSal)
+                        {
+                            age = RecSal;
+                        }
+                    
+                        public void printRec()
+                        {
+                            System.out.println("name : " + name ); // print the value for “name”
+                            System.out.println("age :" + age); //prints the value for “age”
+                        }
+                    
+                        public static void main(String args[])
+                        {
+                            Record r = new Record("Ram");
+                            r.setAge(23);
+                            r.printRec();
+                        }
+                    }                                        
+                  </pre>
+              </div><hr>
+
+              <div class="chap-3-java">
+                <h5>&#10114;     Static Variables :</h5>
+                <p>  
+                  ● Static variables are also known as Class variables.<br><br> 
+                  ● These variables are declared similarly as instance variables. The difference is that static variables are declared using the static keyword within a class outside any 
+                    method constructor or block.<br><br> 
+                  ● Unlike instance variables, we can only have one copy of a static variable per class irrespective of how many objects we create.<br><br> 
+                  ● Static variables are created at the start of program execution and destroyed automatically when execution ends.<br><br> 
+                  ● Initialization of Static Variable is not Mandatory. Its default value is 0.<br><br> 
+                  ● If we access the static variable like the Instance variable (through an object), the compiler will show the warning message, which won’t halt the program. The compiler will replace 
+                    the object name with the class name automatically.<br><br>
+                  ● If we access the static variable without the class name, the compiler will automatically append the class name. 
+                      
+                </p>
+              </div>
+                       
+              <div class="chap-3-java">
+                  <h5>syntax :</h5>                
+                  <pre>         
+                    static < DataType > < variable_name >;                           
+                  </pre>                                  
+              </div>
+
+              <div class="chap-3-java">
+                <h5>Example :</h5>                
+                <pre>         
+                      {
+                        int rollno;
+                        String name;
+                        static String college ="GGGI"; //Static Variable gets memory once
+                    
+                        /*Constructor of Student class*/
+                        Student(int r,String n)
+                        {
+                            rollno = r;
+                            name = n;
+                        }
+                        
+                        /*Method For Displaying Student Details*/
+                        void display()
+                        {
+                            System.out.println(rollno+" "+name+" "+college); // print the value of roll no, name and 
+                                                                            //college
+                        }
+                    
+                        public static void main(String args[])
+                        {
+                            Student s1 = new Student(101,"Gagan");
+                            Student s2 = new Student(102,"Raman");
+                            s1.display();  // call the display function using the s1 object
+                            s2.display();   // call the display function using the s2 object
+                        }                    
+                      }                           
+                </pre>                                  
+              </div>
+            <!--java chap-3 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-3-->
+
+<!--******************************chap-3 end*********************************-->
+
+
+<!--*******************************chap-4 start***********************************-->
+
+<!-- java tuts section start chap-4-->
+<section class="java-tut-sec section-padding" id="ja-data-types">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Data-Types in Java</h3><hr>
+
+            <!--java chap-4 start-->
+              <div class="chap-4-java">
+                  <h5>Introduction :</h5>
+                  <p> A data type is an attribute of a variable which tells the compiler or interpreter how the programmer intends to use the variable. 
+                      It defines the operations that can be done on the data and what type of values can be stored. 
+                      In this article, I will give you a brief insight into the different data types in Java.
+                  </p>
+              </div>
+            
+              <div class="chap-4-java">
+                <h5>Data types are divided into two groups: </h5>
+                <p>
+                  ● <strong>Primitive data types</strong> -  <mark>includes byte, short, int, long, float, double, boolean and char</mark><br><br>
+                  ● <strong>Non-Primitive data types</strong> -  <mark>such as String, Arrays and Classes (you will learn more about these in a later chapter)</mark>                 
+                </p>
+              </div><hr>
+            
+              <div class="chap-4-java">
+                <h5>&#10112;   Primitive Data Types :</h5>
+                <table class="table table-hover">
+                  <thead>
+                    <tr>
+                      <th scope="col">#</th>
+                      <th scope="col">Data</th>
+                      <th scope="col">Type</th>
+                      <th scope="col">Size-Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                      <tr>
+                        <th scope="row">1</th>
+                        <td>byte</td>
+                        <td>1 byte</td>
+                        <td>Stores whole numbers from -128 to 127</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">2</th>
+                        <td>short</td>
+                        <td>2 bytes</td>
+                        <td>Stores whole numbers from -32,768 to 32,767/td>
+                      </tr>
+                      <tr>
+                        <th scope="row">3</th>
+                        <td>int</td>
+                        <td>4 bytes</td>
+                        <td>Stores whole numbers from -2,147,483,648 to 2,147,483,647</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">4</th>
+                        <td>long</td>
+                        <td>8 bytes</td>
+                        <td>Stores whole numbers from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">5</th>
+                        <td>float</td>
+                        <td>4 bytes</td>
+                        <td>Stores fractional numbers. Sufficient for storing 6 to 7 decimal digits </td>
+                      </tr>
+                      <tr>
+                        <th scope="row">6</th>
+                        <td>double </td>
+                        <td>8 bytes</td>
+                        <td>Stores fractional numbers. Sufficient for storing 15 decimal digits</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">7</th>
+                        <td>boolean</td>
+                        <td>1 bit</td>
+                        <td>Stores true or false values</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">8</th>
+                        <td>char</td>
+                        <td>2 bytes</td>
+                        <td>Stores a single character/letter or ASCII values</td>
+                      </tr>
+                  </tbody>
+                </table><br>
+              </div><hr>
+            
+              <div class="chap-4-java">
+                  <h5>Non-Premetive Data Types :</h5>
+                  <p>       
+                    Non-primitive data types are called reference types because they refer to objects.
+                    Non-primitive types are created by the programmer and is not defined by Java (except for String).                                                     
+                  </p>                                  
+              </div>
+            <!--java chap-4 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-4-->
+
+<!--******************************chap-4 end*********************************-->
+
+<!--*******************************chap-5 start******************************-->
+
+<!-- java tuts section start chap-5-->
+<section class="java-tut-sec section-padding" id="ja-operators">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Operators in Java</h3><hr>
+
+            <!--java chap-5 start-->
+              <div class="chap-5-java">
+                  <h5><mark>Introduction </mark>:</h5>
+                  <p> 
+                      Java supports a rich set of operators. We have already used several of them, such as =,
+                      +, –, and *. An operator is a symbol that tells the computer to perform certain mathematical or
+                      logical manipulations. Operators are used in programs to manipulate data and variables. They
+                      usually form a part of mathematical or logical expressions.                    
+                  </p>
+              </div>
+            
+              <div class="chap-5-java">
+                <h5>Java operators can be classified into a number of related categories as below :</h5>
+                <p>
+                    1. Assignment Operator<br>
+                    2. Arithmetic Operators<br>  
+                    3. Logical Operators<br>
+                    4. Comparision Operators<br>
+                    5. Ternary Operator<br>                  
+                </p>
+              </div>
+            
+              <div class="chap-5-java">
+                <h5><mark>Assignment Operator :</mark></h5>
+                <p> The single-line comment is used to comment only one line of the code. 
+                  It is the widely used and easiest way of commenting the statements.
+                  Single line comments starts with two forward slashes (//).<br>
+                                            
+                </p>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5>Example:</h5>
+                <pre>           = is the assignment operator.
+                                a=10;
+                                a=a+10;                             
+                </pre>
+              </div><br>
+                      
+              <div class="chap-5-java">
+                  <h5><mark>Arithmetic Operators :</mark></h5>                 
+                  <p>        
+                     Arithmetic operators are used to perform mathematical operations.        
+                  </p>                                  
+              </div>
+              <div class="chap-5-java">
+                <h5><mark>Example :</mark></h5>                 
+                <pre>        
+                          a=10
+                          (+) - additional -- a=a+10 =20
+                          (-)- substract --a=a-10 =0
+                          (*) - multiplication -- a=a*10=100
+                          (/)-division -- a=a/3=3
+                          (%)- modular --- a=a%3 =1
+                          3)10(3 10/3=3
+                          9
+                          -----
+                          1 10%3=1     
+                </pre>                                  
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5><mark>Logical Operator :</mark></h5>
+                <p> Logical operator are used to combine two or more relational
+                    operations.>                                            
+                </p>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5>Example:</h5>
+                <pre>          
+                                && - AND operator
+                                || - OR operator
+                                a=10,b=25;
+                                a>b && a>20
+                                false && false = false
+                                false && true =false
+                                true && false =false
+                                true && true =true
+                                a>b || a>0
+                                false || true = true     
+                                true || true =true
+                                true || false =true
+                                false || false =false                     
+                </pre>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5><mark>Relational Operator :</mark></h5>
+                <p> Relational operator are the operators that defines the relation
+                    between two operands.
+                    It returns true if relation is true otherwise false<br>                                           
+                </p>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5>Example:</h5>
+                <pre>           
+                      > : greater than
+                      < : less than
+                      == : equals to
+                      >= : greater than equals to
+                      <= : less than equals to
+                      != : is not equals to
+                      class operator
+                      {  
+                        public static void main(String []args)
+                        {
+                        int a=20,b=15;
+                        System.out.println("Value of a is greater than b: "+(a>b));
+                        System.out.println("Value of a is less than b: "+(a<b));
+                        System.out.println("value of a is equals to b :"+(a==b));
+                        System.out.println("value of a is greater than or equals to b :"+(a>=b));
+                        System.out.println("value of a is less than or equals to b :"+(a<=b));
+                        System.out.println("value of a is not equals to b :"+(a!=b));
+                        }
+                      }                         
+                </pre>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5><mark> Conditional Operator/ Ternary Operator :</mark></h5>
+                <p> Conditional operator is used to execute two
+                    different statement based on the condition result(true/false).
+                    In conditional operator two special symbols are used : (?,:)<br>
+                                            
+                </p>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5>Syntax:</h5>
+                <pre>           
+                      condition?true_statement : false_statement;
+                </pre>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5>Example:</h5>
+                <pre>           
+                          int a;
+                          a=-10;
+                          a>0?System.out.println("a is positive"): System.out.println("a is negative");
+
+                </pre>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5><mark>Bitwise Operator :</mark></h5>
+                <p> 
+                  These operators are used for testing the bits. Bitwise operators may
+                  not be applied to float or double.
+                  & - Bitwise AND
+                  !- Bitwise OR
+                  ^ - Bitwise exclusive OR
+                  ~ : One's complement<br>
+                                            
+                </p>
+              </div><br>
+
+              <div class="chap-5-java">
+                <h5>Example:</h5>
+                <pre>           
+                      int a=4;
+                      int b=5;
+                      System.out.println("Bitwise AND of a nad b = "+(a&b));
+                      execution : a=100;
+                      b=101;
+                      100
+                      101
+                      ----
+                      100 =4
+                      output : Bitwise AND of a nad b = 4
+                </pre>
+              </div><br>
+            <!--java chap-5 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-5-->
+
+<!--******************************chap-5 end*************************************-->
+
+<!--*******************************chap-6 start***********************************-->
+
+<!-- java tuts section start chap-6-->
+<section class="java-tut-sec section-padding" id="ja-conditional">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Conditional Statements</h3><hr>
+
+            <!--java chap-6 start-->
+              <div class="chap-6-java">
+                  <h5>Introduction :</h5>
+                  <p> Java, like all other programming languages, is equipped with specific statements that allow us to check a
+                      condition and execute certain parts of code depending on whether the condition is true or false. Such statements
+                      are called <mark>conditional, and are a form of composite statement. </mark>                  
+                  </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                <h5>In Java, there are two forms of conditional statements: </h5>
+                <p>
+                  ● the if-else statement, to choose between two alternatives;<br>
+                  ● the switch statement, to choose between multiple alternatives.
+                </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                <h5>&#10112;  if statement :</h5>
+                <p>
+                  The Java if statement tests the condition. It executes the if block if condition is true.
+                </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                  <h5>Syntax :</h5>
+                  <pre>       
+                      if(condition){  
+                      //code to be executed  
+                      }  
+                                                                         
+                  </pre>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>Example :</h5>
+                <pre>       
+                      if (20 > 18) {
+                        System.out.println("20 is greater than 18");
+                      }                                                                 
+                </pre>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>&#10113; Java if-else Statement :</h5>
+                <p>
+                  The Java if-else statement also tests the condition. 
+                  It executes the if block if condition is true otherwise else block is executed.
+                </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                  <h5>Syntax :</h5>
+                  <pre>       
+                      if(condition){  
+                        //code if condition is true  
+                        }
+                      else{  
+                        //code if condition is false  
+                        }                                                                         
+                  </pre>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>Example :</h5>
+                <pre>       
+                      int time = 20;
+                      if (time < 18) {
+                        System.out.println("Good day.");
+                      } 
+                      else {
+                        System.out.println("Good evening.");
+                      }
+                      // Outputs "Good evening."                                                                           
+                </pre>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>&#10114; The else if Statement :</h5>
+                <p>
+                    Use the else if statement to specify a new condition if the first condition is false.
+                </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                  <h5>Syntax :</h5>
+                  <pre>       
+                      if (condition1) {
+                        // block of code to be executed if condition1 is true
+                      } else if (condition2) {
+                        // block of code to be executed if the condition1 is false and condition2 is true
+                      } else {
+                        // block of code to be executed if the condition1 is false and condition2 is false
+                      }                                                                                      
+                  </pre>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>Example :</h5>
+                <pre>       
+                      int time = 22;
+                      if (time < 10) {
+                        System.out.println("Good morning.");
+                      } else if (time < 20) {
+                        System.out.println("Good day.");
+                      } else {
+                        System.out.println("Good evening.");
+                      }
+                      // Outputs "Good evening."                                                                                             
+                </pre>                                  
+              </div><br><hr>
+
+              <div class="chap-6-java">
+                <h5>&#10115; The switch statement:</h5>
+                <p>
+                  If we have to realize a multiple-choice selection we can use several nested if-else statements. Java has also
+                  a specific statement that can be used in specific cases to realize in a simpler way a multiple-choice selection
+                </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                  <h5>Syntax :</h5>
+                  <pre>       
+                        switch (expression ) {
+                          case label-1 : statements-1
+                          break;
+                          ...
+                          case label-n : statements-n
+                          break;
+                          default: default-statements
+                          }                                                                 
+                  </pre>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>Example :</h5>
+                <pre>       
+                      Computing the days of the month.
+                      int month, daysOfMonth;
+                      ...
+                      switch (month) {
+                      case 4: case 6: case 9: case 11:
+                      daysOfMonth = 30;
+                      break;
+                      case 1: case 3: case 5: case 7: case 8: case 10: case 12:
+                      daysOfMonth = 31;
+                      break;
+                      case 2:
+                      daysOfMonth = 28;
+                      break;
+                      default:
+                      daysOfMonth = 0;
+                      System.out.println("Month is not valid");
+                      }
+                      System.out.println("Days: " + daysOfMonth);                                                                                            
+                </pre>                                  
+              </div><br><hr>
+
+              
+              <div class="chap-6-java">
+                <h5>&#10116; Java Continue statement:</h5>
+                <p>
+                  The continue statement breaks one iteration (in the loop), 
+                  if a specified condition occurs, and continues with the next iteration in the loop.
+                </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                <h5>Example :</h5>
+                <pre>       
+                    for (int i = 0; i < 10; i++) {
+                      if (i == 4) {
+                        continue;
+                      }
+                      System.out.print(i);
+                    }
+                    
+                    //Output
+                    0 1 2 3 4 5 6 7 8 9                                                                                                           
+                </pre>                                  
+              </div><br><hr>
+
+              <div class="chap-6-java">
+                <h5><mark>Looping Statements</mark> :</h5>
+                <p>
+                  The Java for loop is used to iterate a part of the program several times. 
+                  If the number of iteration is fixed, it is recommended to use for loop.
+                </p>
+              </div><br>
+            
+              <div class="chap-6-java">
+                  <h5>&#10112;Java while-loop:</h5>
+                  <p>       
+                    The while loop loops through a block of code as long as a specified condition is true:                                                   
+                  </p>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>Syntax:</h5>
+                <pre>       
+                      while (condition) {
+                        // code block to be executed
+                      }
+                      In the example below, the code in the loop will run, over and over again, 
+                      as long as a variable (i) is less than 5:                                                   
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>Example :</h5>
+                <pre>       
+                      int i = 0;
+                      while (i < 5) {
+                        System.out.println(i);
+                        i++;
+                      }                                                                                                                 
+                </pre>                                  
+              </div><br>
+
+              <div class="chap-6-java">
+                <h5>&#10113;Java For Loop:</h5>
+                <p>       
+                    When you know exactly how many times you want to loop through a block of code, 
+                    use the for loop instead of a while loop:                                                   
+                </p>                                  
+            </div><br>
+
+            <div class="chap-6-java">
+              <h5>Syntax:</h5>
+              <pre>       
+                    for (statement 1; statement 2; statement 3) {
+                      // code block to be executed
+                    }
+                    Statement 1 is executed (one time) before the execution of the code block.
+                    Statement 2 defines the condition for executing the code block.
+                    Statement 3 is executed (every time) after the code block has been executed.
+                    The example below will print the numbers 0 to 4:                                                   
+            </div><br>
+
+            <div class="chap-6-java">
+              <h5>Example :</h5>
+              <pre>       
+                  for (int i = 0; i < 5; i++) {
+                    System.out.println(i);
+                  }                                                                                                                   
+              </pre>                                  
+            </div><br>
+
+            <div class="chap-6-java">
+              <h5>&#10114;For-Each Loop:</h5>
+              <p>       
+                There is also a "for-each" loop, which is used exclusively to loop through elements in an array:                                                   
+              </p>                                  
+            </div><br>
+
+            <div class="chap-6-java">
+              <h5>Syntax:</h5>
+              <pre>       
+                for (type variableName : arrayName) {
+                  // code block to be executed
+                }
+                The following example outputs all elements in the cars array, using a "for-each" loop:
+              </pre>                                       
+            </div><br>
+
+            <div class="chap-6-java">
+              <h5>Example :</h5>
+              <pre>       
+                    String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+                    for (String i : cars) {
+                      System.out.println(i);
+                    }                                                                                                                       
+              </pre>                                  
+            </div><br>
+            <!--java chap-6 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-6-->
+
+<!--******************************chap-6 end*********************************-->
+
+<!--******************************chap-7 start*********************************-->
+<section class="java-tut-sec section-padding" id="ja-keywords">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+          <div class="tut-java-begin box">
+            <h3 class="text-center">Keywords</h3><hr>
+            <!--java chap-7 start-->
+                    <div class="chap-7-java">
+                      <h5>Introduction :</h5>
+                      <p>
+                          Java keywords are also known as reserved words. 
+                          Keywords are the words that have predefine meaning in that language, 
+                          they cannot be used as a variable or object name or class name.
+                      </p>
+                    </div>
+
+                    <div class="chap-7-java">
+                      <h5>The following are the keywords in java:</h5>
+                      <p><strong>abstract:</strong> 
+                          Java abstract keyword is used to declare an abstract class. 
+                          An abstract class can provide the implementation of the interface. 
+                          It can have abstract and non-abstract methods.
+                      </p>
+
+                      <p><strong>break:</strong> 
+                        Java break keyword is used to break the loop or switch statement. 
+                        It breaks the current flow of the program at specified conditions
+                      </p>
+
+                      <p><strong>case:</strong> 
+                        Java case keyword is used with the switch statements to mark blocks of text.
+                      </p>
+
+                      <p><strong>enum:</strong> 
+                        Java enum keyword is used to define a fixed set of constants. 
+                        Enum constructors are always private or default.
+                      </p>
+
+                      <p><strong>extends:</strong> 
+                        Java extends keyword is used to indicate that 
+                        a class is derived from another class or interface.
+                      </p>  
+
+                      <p><strong>final:</strong> 
+                        Java final keyword is used to indicate that a variable holds a constant value. 
+                        It is used with a variable. 
+                        It is used to restrict the user from updating the value of the variable.
+                      </p>
+
+                      <p><strong>catch:</strong> 
+                        Java catch keyword is used to catch the exceptions generated by try statements. 
+                        It must be used after the try block only.
+                      </p>
+
+                      <p><strong>default:</strong> 
+                        Java default keyword is used to specify the default 
+                        block of code in a switch statement.
+                      </p>
+
+                      <p><strong>finally:</strong> 
+                        Java finally keyword indicates a block of code in a try-catch structure. 
+                        This block is always executed whether an exception is handled or not.
+                      </p>
+
+                      <p><strong>instanceof:</strong> 
+                        Java instanceof keyword is used to 
+                        test whether the object is an instance of the specified class or implements an interface
+                      </p>
+
+                      <p><strong>implements:</strong> 
+                        Java implements keyword is used to implement an interface.
+                      </p>
+                      
+                      <p><strong>import:</strong> 
+                        Java import keyword makes classes and interfaces available 
+                        and accessible to the current source code.
+                      </p> 
+
+                      <p><strong>package:</strong> 
+                        Java package keyword is used to declare a Java package that includes the classes.
+                      </p> 
+
+                      <p><strong>static:</strong> 
+                        Java static keyword is used to indicate that a variable or method is a class method. 
+                        The static keyword in Java is mainly used for memory management.
+                      </p>
+                      
+                      <p><strong>super:</strong> 
+                        Java super keyword is a reference variable that is used to refer to parent class objects. 
+                        It can be used to invoke the immediate parent class method.
+                      </p>
+
+                      <p><strong>this:</strong> 
+                        Java this keyword can be used to refer the current object in a method or constructor.
+                      </p>
+
+                      <p><strong>throw:</strong> 
+                          The Java throw keyword is used to explicitly throw an exception. 
+                          The throw keyword is mainly used to throw custom exceptions. 
+                          It is followed by an instance.
+                      </p>
+                    </div>
+
+              <!--java chap-7 end-->              
+          </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-7-->
+
+<!--*******************************chap-8 start******************************-->
+
+<!-- java tuts section start chap-8-->
+<section class="java-tut-sec section-padding" id="ja-arrays">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Java Arrays</h3><hr>
+
+            <!--java chap-8 start-->
+              <div class="chap-8-java">
+                  <h5><mark>Introduction </mark>:</h5>
+                  <p> 
+                    Arrays are used to store multiple values in a single variable, instead of declaring separate variables for each value.
+                    We have now declared a variable that holds an array of strings. To insert values to it, we can use an array literal 
+                    - place the values in a comma-separated list, inside curly braces:<br><br>
+                    
+                    String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};<br>
+                      
+                    To create an array of integers, you could write:<br><br>
+                                       
+                    int[] myNum = {10, 20, 30, 40};<br>
+                                        
+                    Access the Elements of an Array
+                    You access an array element by referring to the index number.                                      
+                  </p>
+              </div>
+            
+              <div class="chap-8-java">
+                <h5>Example:</h5>
+                <pre>
+                    String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+                    System.out.println(cars[0]);
+                    // Outputs Volvo                                  
+                </pre>
+              </div>
+    
+            <!--java chap-8 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-8-->
+
+<!--******************************chap-8 end*************************************-->
+
+
+<!--*******************************chap-9 start******************************-->
+
+<!-- java tuts section start chap-9-->
+<section class="java-tut-sec section-padding" id="ja-input-types">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Java Input Types</h3><hr>
+
+            <!--java chap-9 start-->
+              <div class="chap-9-java">
+                  <h5>The three input methods in Java, namely the Scanner class, the BufferedReader class, and command line argument</h5><br>
+                  <p> 
+                    <strong>Java Scanner Class</strong>  :<br>
+                    Java Scanner class allows the user to take input from the console. 
+                    It belongs to java.util package. It is used to read the input of primitive types like int, 
+                    double, long, short, float, and byte. It is the easiest way to read input in Java program.                                    
+                  </p>
+              </div>
+            
+              <div class="chap-9-java">
+                <h5>Syntax:</h5>
+                <pre>
+                  Scanner sc=new Scanner(System.in);  
+                  The above statement creates a constructor of the Scanner class having System.
+                  inM as an argument. It means it is going to read from the standard input stream of the program. 
+                  The java.util package should be import while using Scanner class.                 
+                  It also converts the Bytes (from the input stream) into characters using the platform's default 
+                  charset                                                   
+                </pre>
+              </div>
+              <div class="chap-9-java">
+                <h5>Example:</h5>
+                <pre>
+                    import java.util.*;  
+                    class UserInputDemo   
+                    {  
+                    public static void main(String[] args)  
+                    {  
+                    Scanner sc= new Scanner(System.in);    //System.in is a standard input stream  
+                    System.out.print("Enter first number- ");  
+                    int a= sc.nextInt();  
+                    System.out.print("Enter second number- ");  
+                    int b= sc.nextInt();  
+                    System.out.print("Enter third number- ");  
+                    int c= sc.nextInt();  
+                    int d=a+b+c;  
+                    System.out.println("Total= " +d);  
+                    }  
+                    }                                                   
+                </pre>
+              </div><br>
+
+              <div class="chap-9-java">
+                <p> 
+                  <strong> Buffered Reader Class</strong>  :<br>
+                  This is the Java classical method to take input, Introduced in JDK1.0. 
+                  This method is used by wrapping the System.in (standard input stream) in an InputStreamReader which is wrapped in a BufferedReader, 
+                  we can read input from the user in the command line.                                    
+                </p>
+                <p> 
+                  The input is buffered for efficient reading.
+                  The wrapping code is hard to remember.Using Buffered Reader Class                                                   
+                </p>
+                <p> 
+                  This is the Java classical method to take input, Introduced in JDK1.0. This method is used by wrapping the System.in (standard input stream) in an InputStreamReader which is wrapped in a BufferedReader, we can read input from the user in the command line. 
+                  The input is buffered for efficient reading. The wrapping code is hard to remember.                                
+                </p>
+            </div>
+
+            <div class="chap-9-java">
+              <h5>Example:</h5>
+              <pre>
+                import java.io.BufferedReader;
+                import java.io.IOException;
+                import java.io.InputStreamReader;
+                public class Test {
+                    public static void main(String[] args)
+                        throws IOException
+                    {
+                        // Enter data using BufferReader
+                        BufferedReader reader = new BufferedReader(
+                            new InputStreamReader(System.in));
+                 
+                        // Reading data using readLine
+                        String name = reader.readLine();
+                 
+                        // Printing the read line
+                        System.out.println(name);
+                    }
+                }
+                                       
+              </pre>
+            </div><br><hr>
+
+            <div class="chap-9-java">
+              <h5>Command Line Arguments:</h5>
+              <p> 
+                Command line argument is an argument i.e. passed at the time of running the java program.<br>
+                ● The arguments passed from the console can be received in the java program and it can be used as an input.<br>
+                ● So, it provides a convenient way to check the behavior of the program for the different values. 
+                You can pass N (1,2,3 and so on) numbers of arguments from the command prompt.                                                 
+              </p>
+            </div>
+
+            <div class="chap-9-java">
+              <h5>Example:</h5>
+              <pre>
+                class CommandLineExample
+                {  
+                  public static void main(String args[])
+                  {  
+                    System.out.println("Your first argument is: "+args[0]);  
+                  }  
+                }                                         
+              </pre>
+            </div><br><hr>
+       
+            <!--java chap-9 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-9-->
+
+<!--******************************chap-9 end*************************************-->
+
+
+<!--*******************************chap-10 start******************************-->
+
+<!-- java tuts section start chap-10-->
+<section class="java-tut-sec section-padding" id="ja-cl-obj">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Classes and Objects</h3><hr>
+
+            <!--java chap-10 start-->
+              <div class="chap-10-java">
+                  <h5>Introduction</h5>
+                  <p> 
+                    ●  Java is an object-oriented programming language.<br><br>
+                    ●  Everything in Java is associated with classes and objects, along with its attributes and methods. For example: in real life, a car is an object. 
+                       The car has attributes, such as weight and color, and methods, such as drive and brake.<br><br>
+                    ●  A Class is like an object constructor, or a "blueprint" for creating objects.                                   
+                  </p>
+              </div>
+            
+              <div class="chap-10-java">
+                <h5>Create a Class :</h5>
+                <p>
+                  To create a class, use the keyword class:
+                </p>
+                <h5>Example:</h5>
+                <pre>
+                  public class Main {
+                    int x = 5;
+                  }                                                   
+                </pre>
+              </div><hr>
+
+              <div class="chap-10-java">
+                <h5>Create an Object :</h5>
+                <p>
+                  ● In Java, an object is created from a class. We have already created the class named Main, so now we can use this to create objects.<br><br>
+                  ● To create an object of Main, specify the class name, followed by the object name, and use the keyword new:
+                </p>
+                <h5>Example:</h5>
+                <pre>
+                    public class Main {
+                      int x = 5;
+                    
+                      public static void main(String[] args) {
+                        Main myObj = new Main();
+                        System.out.println(myObj.x);
+                      }
+                    }                                                                  
+                </pre>
+              </div><br><hr>       
+            <!--java chap-10 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-10-->
+
+<!--******************************chap-10 end*************************************-->
+
+<!--*******************************chap-11 start******************************-->
+
+<!-- java tuts section start chap-11-->
+<section class="java-tut-sec section-padding" id="ja-methods">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Methods and Method Overloading</h3><hr>
+
+            <!--java chap-11 start-->
+              <div class="chap-11-java">
+                  <h5>Java Methods :</h5>
+                  <p> 
+                    A method is a block of code which only runs when it is called.
+                    You can pass data, known as parameters, into a method.
+                    Methods are used to perform certain actions, and they are also known as functions.                                                    
+                  </p>
+              </div>
+
+              <div class="chap-11-java">
+                <h5>Create a method :</h5>
+                <p> 
+                  A method must be declared within a class. It is defined with the name of the method, 
+                  followed by parentheses (). Java provides some pre-defined methods, 
+                  such as <mark>System.out.println()</mark>, 
+                  but you can also create your own methods to perform certain actions.                                                    
+                </p>
+                <h5>Example :</h5>
+                <pre>
+                    public class Main {
+                      static void myMethod() {
+                        // code to be executed
+                      }
+                    }                 
+                </pre>
+              </div><br>
+
+              <div class="chap-11-java">
+                <h5>Call a Method :</h5>
+                <p> 
+                  To call a method in Java, write the method's name 
+                  followed by two parentheses () and a semicolon;                                                    
+                </p>
+                <h5>Example :</h5>
+                <pre>
+                  public class Main {
+                    static void myMethod() {
+                      System.out.println("I just got executed!");
+                    }
+                  
+                    public static void main(String[] args) {
+                      myMethod();
+                    }
+                  }
+                  
+                  // Outputs "I just got executed!"                         
+                </pre>
+              </div><br><hr>
+            
+              <div class="chap-11-java">
+                <h5>Parameters and Arguments :</h5>
+                <p>
+                    ● Information can be passed to methods as parameter. Parameters act as variables inside the method.<br>
+                    ● Parameters are specified after the method name, inside the parentheses.<br> 
+                      You can add as many parameters as you want, just separate them with a comma.
+                </p>
+                <h5>Example:</h5>
+                <pre>
+                  public class Main {
+                    static void myMethod(String fname) {
+                      System.out.println(fname + " Refsnes");
+                    }
+                  
+                    public static void main(String[] args) {
+                      myMethod("Liam");
+                      myMethod("Jenny");
+                      myMethod("Anja");
+                    }
+                  }
+                  // Liam Refsnes
+                  // Jenny Refsnes
+                  // Anja Refsnes                                                                 
+                </pre>
+              </div><br><hr>
+
+              <div class="chap-11-java">
+                <h5>Method Overloading :</h5>
+                <p>
+                  With method overloading, multiple methods can have the same name with different parameters:
+                </p>
+                <h5>Example:</h5>
+                <pre>
+                    static int plusMethodInt(int x, int y) {
+                      return x + y;
+                    }
+                    
+                    static double plusMethodDouble(double x, double y) {
+                      return x + y;
+                    }
+                    
+                    public static void main(String[] args) {
+                      int myNum1 = plusMethodInt(8, 5);
+                      double myNum2 = plusMethodDouble(4.3, 6.26);
+                      System.out.println("int: " + myNum1);
+                      System.out.println("double: " + myNum2);
+                    }                                                                      
+                </pre>
+              </div><br><hr>       
+            <!--java chap-11 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-11-->
+
+<!--******************************chap-11 end*************************************-->
+
+<!--*******************************chap-12 start******************************-->
+
+<!-- java tuts section start chap-12-->
+<section class="java-tut-sec section-padding" id="ja-fmc">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Final Variable/Method/Class</h3><hr>
+
+            <!--java chap-11 start-->
+              <div class="chap-12-java">
+                  <h5>Java final variable :</h5>
+                  <p> 
+                    If you make any variable as final, you cannot change the value of final variable(It will be constant).
+                  </p>
+                  <h5>Example :</h5>
+                  <pre>
+                      class Bike9{  
+                        final int speedlimit=90;//final variable  
+                        void run(){  
+                        speedlimit=400;  
+                        }  
+                        public static void main(String args[]){  
+                        Bike9 obj=new  Bike9();  
+                        obj.run();s                    
+                  </pre>
+              </div><br><hr>
+
+              <div class="chap-12-java">
+                <h5>Java final Method :</h5>
+                <p> 
+                  If you make any method as final, you cannot override it.
+                </p>
+                <h5>Example :</h5>
+                <pre>
+                    class Bike{  
+                      final void run(){System.out.println("running");}  
+                    }  
+                        
+                    class Honda extends Bike{  
+                      void run(){System.out.println("running safely with 100kmph");
+                    }  
+                        
+                      public static void main(String args[]){  
+                      Honda honda= new Honda();  
+                      honda.run();  
+                      }  
+                    }                               
+                </pre>
+              </div><br><hr>
+
+              <div class="chap-12-java">
+                <h5>Java final class :</h5>
+                <p> 
+                  If you make any class as final, you cannot extend it.
+                </p>
+                <h5>Example :</h5>
+                <pre>
+                    final class Bike{}  
+                    class Honda1 extends Bike{  
+                      void run(){System.out.println("running safely with 100kmph");
+                    }      
+                      public static void main(String args[]){  
+                      Honda1 honda= new Honda1();  
+                      honda.run();  
+                      }  
+                    }                                 
+                </pre>
+              </div><hr>       
+            <!--java chap-12 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-12-->
+
+<!--******************************chap-12 end*************************************-->
+
+<!--*******************************chap-13 start******************************-->
+
+<!-- java tuts section start chap-13-->
+<section class="java-tut-sec section-padding" id="ja-acc-mod">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Access Modifiers</h3><hr>
+
+            <!--java chap-13 start-->
+              <div class="chap-13-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                    The access modifiers in Java specifies the accessibility or scope of a field, method, constructor, or class. 
+                    We can change the access level of fields, constructors, methods, and class by applying the access modifier on it.
+                  </p>
+                 
+              </div><br>
+
+              <div class="chap-13-java">
+                <h5>There are four types of Java access modifiers:</h5>
+                <p> <strong>Private:</strong><br>
+                  The access level of a private modifier is only within the class. 
+                  It cannot be accessed from outside the class.
+                </p>
+
+                <p> <strong>Default:</strong><br>
+                  The access level of a default modifier is only within the package. 
+                  It cannot be accessed from outside the package. 
+                  If you do not specify any access level, it will be the default.
+                </p>
+
+                <p> <strong>Protected: </strong>
+                  The access level of a protected modifier is within the package and outside the package through child class. 
+                  If you do not make the child class, it cannot be accessed from outside the package
+                </p>
+
+                <p> <strong>Public: </strong>
+                  The access level of a public modifier is everywhere. 
+                  It can be accessed from within the class, outside the class, within the package and outside the package.
+               </p>
+                <br><hr>     
+            <!--java chap-13 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-13-->
+
+<!--******************************chap-13  end*************************************-->
+
+
+<!--*******************************chap-14 start******************************-->
+
+<!-- java tuts section start chap-14-->
+<section class="java-tut-sec section-padding" id="ja-contruct-overl">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Java Constructor and Constructor Overloading</h3><hr>
+
+            <!--java chap-14 start-->
+              <div class="chap-14-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                      A constructor in Java is a special method that is used to initialize objects. 
+                      The constructor is called when an object of a class is created. 
+                      It can be used to set initial values for object attributes:
+                  </p>                
+              </div>
+
+              <div class="chap-14-java">
+                <h5>Example:</h5>
+                <pre> 
+                    // Create a Main class
+                    public class Main {
+                      int x;  // Create a class attribute
+                    
+                      // Create a class constructor for the Main class
+                      public Main() {
+                        x = 5;  // Set the initial value for the class attribute x
+                      }
+                    
+                      public static void main(String[] args) {
+                        Main myObj = new Main(); // Create an object of class Main (This will call the constructor)
+                        System.out.println(myObj.x); // Print the value of x
+                      }
+                    }
+                    
+                    // Outputs 5         
+                </pre>
+              </div><br>
+              
+              <div class="chap-14-java">
+                <h5>Constructor Parameters :</h5>
+                <p> 
+                  Constructors can also take parameters, which is used to initialize attributes.<br><br>
+                  The following example adds an int y parameter to the constructor. 
+                  Inside the constructor we set x to y (x=y). When we call the constructor, 
+                  we pass a parameter to the constructor (5), which will set the value of x to 5:
+                  
+                </p>                
+            </div>
+
+            <div class="chap-14-java">
+              <h5>Example:</h5>
+              <pre> 
+                  public class Main {
+                    int x;
+                  
+                    public Main(int y) {
+                      x = y;
+                    }
+                    public static void main(String[] args) {
+                      Main myObj = new Main(5);
+                      System.out.println(myObj.x);
+                    }
+                  }
+                  
+                  // Outputs 5
+                  
+              </pre>
+            </div><br><hr>
+
+            <div class="chap-14-java">
+              <h5>Constructor Overloading :</h5>
+              <p> 
+                The constructor overloading can be defined as the concept of having more than one constructor 
+                with different parameters so that every constructor can perform a different task               
+              </p>                
+          </div>
+
+          <div class="chap-14-java">
+            <h5>Example:</h5>
+            <pre> 
+                public class Student {  
+                  //instance variables of the class  
+                  int id;  
+                  String name;  
+                    
+                  Student(){  
+                  System.out.println("this a default constructor");  
+                  }  
+                    
+                  Student(int i, String n){  
+                  id = i;  
+                  name = n;  
+                  }  
+                    
+                  public static void main(String[] args) {  
+                  //object creation  
+                  Student s = new Student();  
+                  System.out.println("\nDefault Constructor values: \n");  
+                  System.out.println("Student Id : "+s.id + "\nStudent Name : "+s.name);  
+                    
+                  System.out.println("\nParameterized Constructor values: \n");  
+                  Student student = new Student(10, "David");  
+                  System.out.println("Student Id : "+student.id + "\nStudent Name : "+student.name);  
+                  }  
+                  }                                
+            </pre>
+          </div><br><hr>
+            <!--java chap-14 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-14-->
+
+<!--******************************chap-14  end*************************************-->
+
+
+<!--*******************************chap-15 start******************************-->
+
+<!-- java tuts section start chap-15-->
+<section class="java-tut-sec section-padding" id="ja-package">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Java Packages</h3><hr>
+
+            <!--java chap-15 start-->
+              <div class="chap-15-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                    A java package is a group of similar types of classes, interfaces and sub-packages.
+                    Package in java can be categorized in two form, built-in package and user-defined package.
+                    There are many built-in packages such as java, lang, awt, javax, swing, net, io, util, sql etc.<br><br>
+                    
+                    Here, we will have the detailed learning of creating and using user-defined packages.                    
+                  </p>                
+              </div>
+
+              <div class="chap-15-java">
+                <h5>Advantages of packages:</h5>
+                <p>
+                  ● Java package is used to categorize the classes and interfaces so that they can be easily maintained.<br>
+                  ● Java package provides access protection.<br>
+                  ● Java package removes naming collision
+                  
+                </p>
+                <h5>Example:</h5>
+                <pre> 
+                    package mypack;  
+                    public class Simple{  
+                    public static void main(String args[]){  
+                        System.out.println("Welcome to package");  
+                      }                      
+                </pre>
+              </div><br>
+              
+              <div class="chap-15-java">
+                <h5>There are three ways to access the package from outside the package.:</h5>
+                <p> 
+                    &#10112;  import package.*;<br>
+                    &#10113;  import package.classname;<br>
+                    &#10114;  fully qualified name.                                    
+                </p>                
+            </div>
+
+            <div class="chap-15-java">
+              <h5> &#10112; Using packagename  :</h5>
+              <p>
+                  ● If you use package.* then all the classes and interfaces of this package will be accessible but not subpackages.<br>
+                  ● The import keyword is used to make the classes and interface of another package accessible to the current package.
+              </p>
+              <h5>Example:</h5>
+              <pre> 
+                    //save by A.java  
+                    package pack;  
+                    public class A{  
+                      public void msg(){System.out.println("Hello");}  
+                    }  
+                    
+                    //save by B.java  
+                    package mypack;  
+                    import pack.*;  
+                      
+                    class B{  
+                      public static void main(String args[]){  
+                      A obj = new A();  
+                      obj.msg();  
+                      }  
+                    }  
+                    Output:Hello                    
+              </pre>
+            </div><br>
+
+            <div class="chap-15-java">
+              <h5> &#10113;  Using packagename.classname  :</h5>
+              <p>
+                  ● If you import package.classname then only declared class of this package 
+                    will be accessible.<br>                  
+              </p>
+              <h5>Example:</h5>
+              <pre> 
+                    //save by A.java  
+      
+                    package pack;  
+                    public class A{  
+                      public void msg(){System.out.println("Hello");}  
+                    }  
+                    //save by B.java  
+                    package mypack;  
+                    import pack.A;  
+                      
+                    class B{  
+                      public static void main(String args[]){  
+                      A obj = new A();  
+                      obj.msg();  
+                      }  
+                    }  
+                    Output:Hello                            
+              </pre>
+            </div><br>
+
+            <div class="chap-15-java">
+              <h5> &#10114; Using fully qualified name :</h5>
+              <p>
+                  ● If you use fully qualified name then only declared class of this package will be accessible. 
+                    Now there is no need to import. But you need to use fully qualified name 
+                    every time when you are accessing the class or interface.
+              </p>
+              <h5>Example:</h5>
+              <pre> 
+                    //save by A.java  
+                    package pack;  
+                    public class A{  
+                      public void msg(){System.out.println("Hello");}  
+                    }  
+                    
+                    //save by B.java  
+                    package mypack;  
+                    class B{  
+                      public static void main(String args[]){  
+                      pack.A obj = new pack.A();//using fully qualified name  
+                      obj.msg();  
+                      }  
+                    }  
+                    Output:Hello                       
+                  </pre>
+            </div><br><hr>
+            <!--java chap-15 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-15-->
+
+<!--******************************chap-15  end*************************************-->
+
+<!--*******************************chap-16 start******************************-->
+
+<!-- java tuts section start chap-16-->
+<section class="java-tut-sec section-padding" id="ja-encap">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Encapsulation</h3><hr>
+
+            <!--java chap-15 start-->
+              <div class="chap-16-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                      Encapsulation in Java is a process of wrapping code and data together into a single unit, 
+                      for example, a capsule which is mixed of several medicines.<br>
+                      We can create a fully encapsulated class in Java by making all the data members of the class private. 
+                      Now we can use setter and getter methods to set and get the data in it.
+                    
+                  </p>                
+              </div>
+
+              <div class="chap-16-java">
+                <h5>Advantages of Encapsulation :</h5>
+                <p>
+                  ● By providing only a setter or getter method, you can make the class read-only or write-only. 
+                    In other words, you can skip the getter or setter methods.<br><br>
+                  ● It provides you the control over the data. Suppose you want to set the value of id which should be greater than 100 only, you can write the logic inside the setter method. 
+                    You can write the logic not to store the negative numbers in the setter methods.<br><br>
+                  ● It is a way to achieve data hiding in Java 
+                    because other class will not be able to access the data through the private data members.<br>
+                  ● The encapsulate class is easy to test. So, it is better for unit testing.<br><br>
+                  ● The standard IDE's are providing the facility to generate the getters and setters. 
+                    So, it is easy and fast to create an encapsulated class in Java.
+                  
+                </p>
+                <h5>Example:</h5>
+                <pre> 
+                  File: Student.java
+
+                  //A Java class which is a fully encapsulated class.  
+                  //It has a private data member and getter and setter methods.  
+                  package com.javatpoint;  
+                  public class Student{  
+                  //private data member  
+                  private String name;  
+                  //getter method for name  
+                  public String getName(){  
+                  return name;  
+                  }  
+                  //setter method for name  
+                  public void setName(String name){  
+                  this.name=name  
+                  }  
+                  }  
+                  
+                  File: Test.java
+                  //A Java class to test the encapsulated class.  
+                  package com.javatpoint;  
+                  class Test{  
+                  public static void main(String[] args){  
+                  //creating instance of the encapsulated class  
+                  Student s=new Student();  
+                  //setting value in the name member  
+                  s.setName("vijay");  
+                  //getting value of the name member  
+                  System.out.println(s.getName());  
+                  }  
+                  }  
+                  Output-
+                  Vijay
+                              
+                </pre>
+              </div><br><hr>
+            <!--java chap-16 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-16-->
+
+<!--******************************chap-16  end*************************************-->
+
+<!--*******************************chap-17 start******************************-->
+
+<!-- java tuts section start chap-17-->
+<section class="java-tut-sec section-padding" id="ja-polymor">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Polymorphism</h3><hr>
+
+            <!--java chap-17 start-->
+              <div class="chap-17-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                    Polymorphism means "many forms", and it occurs when we have many classes that are related to each other by inheritance.<br>
+                    Like we specified in the previous chapter; Inheritance lets us inherit attributes and methods from another class. 
+                    Polymorphism uses those methods to perform different tasks. This allows us to perform a single action in different ways.<br><br>
+                    For example, think of a superclass called Animal that has a method called animalSound(). 
+                    Subclasses of Animals could be Pigs, Cats, Dogs, Birds - 
+                    And they also have their own implementation of an animal sound (the pig oinks, and the cat meows, etc.):                
+                  </p>                
+              </div>
+
+              <div class="chap-17-java">
+                
+                <h5>Example:</h5>
+                <pre> 
+                    class Animal {
+                      public void animalSound() {
+                        System.out.println("The animal makes a sound");
+                      }
+                    }
+                    
+                    class Pig extends Animal {
+                      public void animalSound() {
+                        System.out.println("The pig says: wee wee");
+                      }
+                    }
+                    
+                    class Dog extends Animal {
+                      public void animalSound() {
+                        System.out.println("The dog says: bow wow");
+                      }
+                    }            
+                </pre>
+              </div><br><hr>
+            <!--java chap-17 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-17-->
+
+<!--******************************chap-17  end*************************************-->
+
+<!--*******************************chap-18 start******************************-->
+
+<!-- java tuts section start chap-18-->
+<section class="java-tut-sec section-padding" id="ja-inherit">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Inheritance in Java</h3><hr>
+
+            <!--java chap-17 start-->
+              <div class="chap-18-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                      Java Inheritance (Subclass and Superclass)
+                      In Java, it is possible to inherit attributes and methods from one class to another. We group the "inheritance concept" into two categories:<br><br>
+                      ●  subclass (child) - the class that inherits from another class<br>
+                      ●  superclass (parent) - the class being inherited from<br>
+                      ●  To inherit from a class, use the extends keyword.             
+                  </p>                
+              </div>
+
+              <div class="chap-18-java">
+                <h5>Different Types of Inheritance :</h5>
+                <p> 
+                    ●  Single inheritance<br>
+                    ●  Multi-level inheritance<br>
+                    ●  Multiple inheritance<br>
+                    ●  Multipath inheritance.<br>
+                    ●  Hierarchical Inheritance<br>
+                    ●  Hybrid Inheritance              
+                </p>                
+            </div>
+
+              <div class="chap-18-java">               
+                <h5>Example:</h5>
+                <pre> 
+                      class Vehicle {
+                        protected String brand = "Ford";
+                        public void honk() {
+                          System.out.println("Tuut, tuut!");
+                        }
+                      }
+                      
+                      class Car extends Vehicle {
+                        private String modelName = "Mustang";
+                        public static void main(String[] args) {
+                          Car myFastCar = new Car();
+                          myFastCar.honk();
+                          System.out.println(myFastCar.brand + " " + myFastCar.modelName);
+                        }
+                      }
+                      //Output-
+                      Tuut, tuut!
+                      Ford Mustang     
+                </pre>
+              </div><br><hr>
+            <!--java chap-18 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-18-->
+
+<!--******************************chap-18  end*************************************-->
+
+<!--*******************************chap-19 start******************************-->
+
+<!-- java tuts section start chap-19-->
+<section class="java-tut-sec section-padding" id="ja-interf">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Interfaces</h3><hr>
+
+            <!--java chap-17 start-->
+              <div class="chap-19-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                      ● Another way to achieve abstraction in Java, is with interfaces.<br><br>
+                      ● An interface is a completely "abstract class" that is used to group related methods with empty bodies:<br><br>
+                      ● To access the interface methods, the interface must be "implemented" (kinda like inherited) 
+                        by another class with the implements keyword (instead of extends). 
+                        The body of the interface method is provided by the "implement" class:           
+                  </p>                
+              </div>
+
+              <div class="chap-19-java">               
+                <h5>Example:</h5>
+                <pre> 
+                    interface Animal {
+                      public void animalSound(); // interface method (does not have a body)
+                      public void sleep(); // interface method (does not have a body)
+                    }
+                    
+                    class Pig implements Animal {
+                      public void animalSound() {
+                        System.out.println("The pig says: wee wee");
+                      }
+                      public void sleep() {
+                        System.out.println("Zzz");
+                      }
+                    }
+                    
+                    class Main {
+                      public static void main(String[] args) {
+                        Pig myPig = new Pig();
+                        myPig.animalSound();
+                        myPig.sleep();
+                      }
+                    }                 
+                </pre>
+              </div><br><hr>
+            <!--java chap-19 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-19-->
+
+<!--******************************chap-19  end*************************************-->
+
+<!--*******************************chap-20 start******************************-->
+
+<!-- java tuts section start chap-20-->
+<section class="java-tut-sec section-padding" id="ja-abs-meth">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Abstract Classes and Methods</h3><hr>
+
+            <!--java chap-17 start-->
+              <div class="chap-20-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+
+                      Data abstraction is the process of hiding certain details and showing only essential information to the user.<br><br>
+                      ● Abstraction can be achieved with either abstract classes or interfaces (which you will learn more about in the next chapter).<br><br>
+
+                      The abstract keyword is a non-access modifier, used for classes and methods:<br><br>
+                      ● <strong>Abstract class :</strong>   is a restricted class that cannot be used to create objects (to access it, it must be inherited from another class).<br>
+                      ● <strong>Abstract method :</strong>  can only be used in an abstract class, and it does not have a body. The body is provided by the subclass (inherited from).
+                        An abstract class can have both abstract and regular methods:                           
+                  </p>                
+              </div>
+
+              <div class="chap-20-java">               
+                <h5>Example:</h5>
+                <pre> 
+                    abstract class Animal {
+                      public abstract void animalSound();
+                      public void sleep() {
+                        System.out.println("Zzz");
+                      }
+                    }                  
+                </pre>
+              </div><br><hr>
+            <!--java chap-20 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-20-->
+
+<!--******************************chap-20  end*************************************-->
+
+<!--*******************************chap-21 start******************************-->
+
+<!-- java tuts section start chap-21-->
+<section class="java-tut-sec section-padding" id="ja-exception">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="tut-java-begin box">
+            <h3 class="text-center">Exception Handling</h3><hr>
+
+            <!--java chap-21 start-->
+              <div class="chap-21-java">
+                  <h5>Introduction :</h5>
+                  <p> 
+                    When executing Java code, different errors can occur: coding errors made by the programmer, errors due to wrong input, or other unforeseeable things.<br>
+                    When an error occurs, Java will normally stop and generate an error message. The technical term for this is: Java will throw an exception (throw an error).
+                                
+                  </p>                
+              </div>
+
+              <div class="chap-21-java">
+                <h5>Java try and catch </h5>
+                <p> 
+                    ● The try statement allows you to define a block of code to be tested for errors while it is being executed.<br>
+                    ● The catch statement allows you to define a block of code to be executed, if an error occurs in the try block.<br>
+                    ● The try and catch keywords come in pairs:                              
+                </p>                
+              </div>
+              <div class="chap-21-java">               
+                <h5>Example:</h5>
+                <pre> 
+                    public class Main {
+                      public static void main(String[ ] args) {
+                        try {
+                          int[] myNumbers = {1, 2, 3};
+                          System.out.println(myNumbers[10]);
+                        } catch (Exception e) {
+                          System.out.println("Something went wrong.");
+                        }
+                      }
+                    }                              
+                </pre>
+              </div><br><hr>
+
+              <div class="chap-21-java">
+                <h5>Finally </h5>
+                <p> 
+                    ● The finally statement lets you execute code, after try...catch, regardless of the result.<br>                              
+                </p>                
+              </div>
+              <div class="chap-21-java">               
+                <h5>Example:</h5>
+                <pre> 
+                    public class Main {
+                      public static void main(String[] args) {
+                        try {
+                          int[] myNumbers = {1, 2, 3};
+                          System.out.println(myNumbers[10]);
+                        } catch (Exception e) {
+                          System.out.println("Something went wrong.");
+                        } finally {
+                          System.out.println("The 'try catch' is finished.");
+                        }
+                      }
+                    }
+                    //output-
+                    Something went wrong.
+                    The 'try catch' is finished.                                     
+                </pre>
+              </div><br><hr>
+            <!--java chap-20 end-->
+        </div>
+      </div>
+    </div>
+  </div>      
+</section>
+<!-- java tuts section end chap-21-->
+
+<!--******************************chap-21  end*************************************-->
+
+
+  <!-- footer start -->
+  <footer class="footer">
+    <div class="footer-top">
+        <div class="container">
+          <div class="row">
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3 class="footer-logo"><span>Tut</span>Mall</h3>
+                    <ul>
+                        <li><a href="#">about</a></li>
+                        <li><a href="#">what we offer</a></li>
+                        <li><a href="#">careers</a></li>
+                        <li><a href="#">certifictes</a></li>
+                        <li><a href="#">blog</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>Learning</h3>
+                    <ul>
+                      <li><a href="#">get the app</a></li>
+                      <li><a href="#">testimonials</a></li>
+                      <li><a href="#">pricing</a></li>
+                      <li><a href="#">faq</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>more</h3>
+                    <ul>
+                      <li><a href="">become a tutorial creater</a></li>
+                      <li><a href="">training webinars</a></li>
+                      <li><a href="">webinars</a></li>
+                      <li><a href="">help and support</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>get in touch</h3>
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook social-icon"></i>facebook</a></li>
+                    <li><a href="#"><i class="fab fa-twitter social-icon"></i>twitter</a></li>
+                    <li><a href="#"><i class="fab fa-instagram social-icon"></i>instagram</a></li>
+                    <li><a href="#"><i class="fab fa-youtube social-icon"></i>youtube</a></li>
+                    <li><a href="#"><i class="fab fa-linkedin social-icon"></i>linkedin</a></li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+        </div>         
+    </div>
+
+    <!-- footer-top end-->
+
+    <!-- back-to-top start-->
+    <button type="button" class="btn btn-danger btn-floating btn-lg" id="btn-back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <!-- back-to-top end-->
+
+    <!-- footer-bottom start-->
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="m-0 py-4 text-center">Copyright &copy;2022 MOXIEDECK SOFTWARE Pvt.Ltd. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- footer-bottom end-->
+
+</div>
+    <!-- main end-->
+
+    <!--style switcher start-->
+
+  <div class="style-switcher js-style-switcher">
+    <div class="style-switcher-toggler js-style-switcher-toggler">
+      <i class="fas fa-cog"></i>
+    </div>
+    <h3>Style switcher</h3>
+    <div class="style-switcher-item">
+      <p class"mb-2>Theme Colors</p>
+      <!-- theme colors-->
+        <div class="theme-colors js-theme-colors">
+            <button type="button" data-js-theme-color="color-1" class="js-theme-color-item color-1">
+            </button>
+            <button type="button" data-js-theme-color="color-2" class="js-theme-color-item color-2">
+            </button>
+            <button type="button" data-js-theme-color="color-3" class="js-theme-color-item color-3">
+            </button>
+            <button type="button" data-js-theme-color="color-4" class="js-theme-color-item color-4">
+            </button>
+            <button type="button" data-js-theme-color="color-5" class="js-theme-color-item color-5">
+            </button>
+        </div>
+    </div>
+    <div class="style-switcher-item">
+      <div class="form-check form-switch">
+        <input class="form-check-input js-dark-mode" type="checkbox" role="switch" id="dark-mode">
+        <label class="form-check-label" for="dark-mode">Dark Mode</label>
+      </div>
+    </div>
+      
+    <div class="style-switcher-item">
+      <div class="form-check form-switch">
+        <input class="form-check-input js-glass-effect" type="checkbox" role="switch" id="glass-effect">
+        <label class="form-check-label" for="glass-effect">Glass Effect</label>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>  
+  <script src="js/TutMall.js"></script>
+</body>
+</html>

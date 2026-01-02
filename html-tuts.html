@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+      <title>Tutorials</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="stylesheet" href="css/font-awesome.css">
+      <link rel="stylesheet" href="css/bootstrap.min.css">
+      <link rel="stylesheet" href="css/TutMall.css">
+      <link rel="stylesheet" href="css/responsive.css">
+      <link rel="stylesheet" class="js-color-style" href="css/colors/color-1.css">     
+</head>
+<body>
+  <!--page loader start-->
+      <div class="page-loader js-page-loader">
+        <div></div>
+      </div>
+  <!--page loader end-->
+
+
+    <!-- main start-->
+<div class="main-wrapper">
+
+     <!-- header start-->
+  <header class="header">
+    <div class="container">
+      <div class="header-main d-flex justify-content-between align-items-center">
+        <div class="header-logo">
+          <a href="TutMall.html"><span>Tut</span>Mall</a>
+        </div>
+        <button type="button" class="hamburger-btn js-header-menu-toggler">
+          <span></span>
+        </button>
+        <div class="header-backdrop js-header-backdrop"></div>
+        <nav class="header-menu js-header-menu ">
+          <button type="button" class="header-close-btn js-header-menu-toggler">
+            <i class="fas fa-times"></i>
+          </button>
+          <ul class="menu">
+            <li class="menu-items"><a href="TutMall.html">Home</a></li>
+            <li class="menu-items menu-items-child">
+              <a href="#" class="js-sub">Courses <i class="fas fa-chevron-down"></i></a>
+              <ul class="sub-menu js-sub-menu">
+                  <li class="sub-menu-items"><a href="tutorials.html">tutorials</a></li>
+                  <li class="sub-menu-items"><a href="tutorial-details.html">tutorial details</a></li>
+              </ul>
+            </li>
+            <li class="menu-items menu-items-child">
+              <a href="#" class="js-sub">pages <i class="fas fa-chevron-down"></i></a>
+              <ul class="sub-menu js-sub-menu">
+                  <li class="sub-menu-items"><a href="log-in.html">log in</a></li>
+                  <li class="sub-menu-items"><a href="sign-up.html">sign up</a></li>
+              </ul>
+            </li>
+            <li class="menu-items"><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!--end of header-->
+
+  <div class="breadcrumb-nav">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="TutMall.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">html tutorial</li>
+        </ol>
+      </nav>
+    </div>  
+  </div>
+
+  <!-- tutorial details start -->
+
+<div class="tutorial-details section-padding">
+
+  <div class="container">
+    <div class="row">
+
+      <div class="col-lg-8">
+
+        <!-- tutorial header start -->
+          <div class="tuts-header box">
+            <h2 class=""text-capitalize>Learn HTML</h2>
+            <ul>
+              <li>Tutorial Viewed -<span>200 times</span></li>
+              <li>Created by - <span>Copyright ©2022 MOXIEDECK SOFTWARE Pvt.Ltd. All Rights Reserved.</span></li>
+              <li>updated on - <span>30/03/2022</span></li>
+              <li>Suggested editors - <span>Visual studio code,Atom,notepad++</span></li>
+            </ul>
+          </div>
+        <!-- tutorial header end-->
+
+        <!-- tutorial tab start -->
+          <nav class="tut-tabs">
+            <div class="nav nav-tabs border-0" id="nav-tab" role="tablist">
+              <button class="nav-link active" id="tut-roadmap-tab" data-bs-toggle="tab" data-bs-target="#tut-roadmap" type="button" role="tab" aria-controls="tut-roadmap" aria-selected="true">tutorial roadmap</button>
+              <button class="nav-link" id="tut-description-tab" data-bs-toggle="tab" data-bs-target="#tut-description" type="button" role="tab" aria-controls="tut-description" aria-selected="false">description</button>
+              <button class="nav-link" id="tut-references-tab" data-bs-toggle="tab" data-bs-target="#tut-references" type="button" role="tab" aria-controls="tut-references" aria-selected="false">references</button>
+              <button class="nav-link" id="tut-videos-tab" data-bs-toggle="tab" data-bs-target="#tut-videos" type="button" role="tab" aria-controls="tut-videos" aria-selected="false">Videos</button>
+            </div>
+          </nav>
+        <!-- tutorial tab end -->
+
+        <!-- tab pen start -->
+
+          <div class="tab-content" id="nav-tabContent">
+               
+            <!-- tut roadmap start -->
+              <div class="tab-pane fade show active" id="tut-roadmap" role="tabpanel" aria-labelledby="tut-roadmap-tab">
+            
+                <div class="tut-roadmap box">
+                  <h3 class="text-capitalize">tutorial roadmap</h3>
+
+                  <!-- accordion start-->
+                    <div class="accordion" id="accordion">
+
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-1">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-1" aria-expanded="true" aria-controls="collapse-1">
+                                Introduction to HTML
+                              </button>
+                            </h2>
+
+                            <div id="collapse-1" class="accordion-collapse collapse show" aria-labelledby="heading-1" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                  <i class="fas fa-play-circle"></i>
+                                    <a href="java-tut.html">History</a> 
+                                  </li>
+                                  <li>                                    
+                                    &#8226;  HTML VS HTML-5
+                                  </li>
+                                  <li>                                   
+                                    &#8226;  Features of HTML-5
+                                  </li>
+                                  <li>                                    
+                                    &#8226;  Advantages of HTML-5
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+              
+                        <!-- accordion item end-->
+
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-2">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-2" aria-expanded="false" aria-controls="collapse-2">
+                                HTML Tags
+                              </button>
+                            </h2>
+
+                            <div id="collapse-2" class="accordion-collapse collapse" aria-labelledby="heading-2" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    <a href="java-tut.html#ja-comment" >Introduction</a>
+                                  </li>
+                                  <li>                                   
+                                    &#8226;  Html Basic Tags
+                                  </li>
+                                  <li>                                   
+                                    &#8226;  HTML-5 introduced Tags
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-3">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-3" aria-expanded="false" aria-controls="collapse-3">
+                                Lists
+                              </button>
+                            </h2>
+
+                            <div id="collapse-3" class="accordion-collapse collapse" aria-labelledby="heading-3" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    <a href="java-tut.html#ja-variables" >Introduction</a>                                   
+                                  </li>
+                                  <li>
+                                    &#8226;  Types and examples
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-4">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-4" aria-expanded="false" aria-controls="collapse-4">
+                                Tables
+                              </button>
+                            </h2>
+
+                            <div id="collapse-4" class="accordion-collapse collapse" aria-labelledby="heading-4" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    <a href="java-tut.html#ja-data-types" >Introduction </a>                                   
+                                  </li>
+                                  <li>                                   
+                                     &#8226; Creating , Updating html tables
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-5">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-5" aria-expanded="false" aria-controls="collapse-5">
+                                HTML Attributes
+                              </button>
+                            </h2>
+
+                            <div id="collapse-5" class="accordion-collapse collapse" aria-labelledby="heading-5" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    <a href="java-tut.html#ja-operators" >Introduction to Java Operators</a>                                    
+                                  </li>
+                                  <li>                                 
+                                    &#8226; Introduction to Html attributes and elements
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->
+                        <!-- accordion item start-->
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-6">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-6" aria-expanded="false" aria-controls="collapse-6">
+                                HTML Forms
+                              </button>
+                            </h2>
+
+                            <div id="collapse-6" class="accordion-collapse collapse" aria-labelledby="heading-6" data-bs-parent="#accordion">
+                              <div class="accordion-body">
+                                <ul>
+                                  <li>
+                                    <i class="fas fa-play-circle"></i>
+                                    <a href="java-tut.html#ja-conditional" >Creating and manipulation of forms</a>                                   
+                                  </li>
+                                  <li>
+                                    &#8226;  Creating and manipulation of forms
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- accordion item end-->  
+                        <!-- accordion item start-->
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="heading-7">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-7" aria-expanded="false" aria-controls="collapse-7">
+                              IFrames
+                            </button>
+                          </h2>
+
+                          <div id="collapse-7" class="accordion-collapse collapse" aria-labelledby="heading-7" data-bs-parent="#accordion">
+                            <div class="accordion-body">
+                              <ul>
+                                <li>
+                                  <i class="fas fa-play-circle"></i>
+                                  <a href="java-tut.html#ja-conditional" >Introduction</a>                                   
+                                </li>
+                                <li>
+                                  &#8226;  Creating the iframes
+                                </li>
+                                <li>
+                                  &#8226;  Manipulating the iframes
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      <!-- accordion item end-->                        
+                    </div>
+                  <!-- accordion end-->
+                </div>
+              </div>
+            <!-- tut roadmap end -->
+          </div>
+        <!-- tab pen end -->
+      </div>
+
+      <div class="col-lg-4">
+          <!-- tutorial sidebar start-->
+            <div class="tut-sidebar box">
+          
+            </div>
+          <!-- tutorial sidebar end-->
+      </div>
+    
+    </div>
+  </div>
+</div>
+
+
+<!-- footer start -->
+<footer class="footer">
+    <div class="footer-top">
+        <div class="container">
+          <div class="row">
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3 class="footer-logo"><span>Tut</span>Mall</h3>
+                    <ul>
+                        <li><a href="#">about</a></li>
+                        <li><a href="#">what we offer</a></li>
+                        <li><a href="#">careers</a></li>
+                        <li><a href="#">certifictes</a></li>
+                        <li><a href="#">blog</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>Learning</h3>
+                    <ul>
+                      <li><a href="#">get the app</a></li>
+                      <li><a href="#">testimonials</a></li>
+                      <li><a href="#">pricing</a></li>
+                      <li><a href="#">faq</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>more</h3>
+                    <ul>
+                      <li><a href="">become a tutorial creater</a></li>
+                      <li><a href="">training webinars</a></li>
+                      <li><a href="">webinars</a></li>
+                      <li><a href="">help and support</a></li>
+                    </ul>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-3">
+                <div class="footer-item">
+                  <h3>get in touch</h3>
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook social-icon"></i>facebook</a></li>
+                    <li><a href="#"><i class="fab fa-twitter social-icon"></i>twitter</a></li>
+                    <li><a href="#"><i class="fab fa-instagram social-icon"></i>instagram</a></li>
+                    <li><a href="#"><i class="fab fa-youtube social-icon"></i>youtube</a></li>
+                    <li><a href="#"><i class="fab fa-linkedin social-icon"></i>linkedin</a></li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+        </div>         
+    </div>
+
+
+    <!-- footer-top end-->
+
+    <!-- footer-bottom start-->
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="m-0 py-4 text-center">Copyright &copy;2022 MOXIEDECK SOFTWARE Pvt.Ltd. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- footer-bottom end-->
+
+</div>
+    <!-- main end-->
+
+    <!--style switcher start-->
+
+  <div class="style-switcher js-style-switcher">
+    <div class="style-switcher-toggler js-style-switcher-toggler">
+      <i class="fas fa-cog"></i>
+    </div>
+    <h3>Style switcher</h3>
+    <div class="style-switcher-item">
+      <p class"mb-2>Theme Colors</p>
+      <!-- theme colors-->
+        <div class="theme-colors js-theme-colors">
+            <button type="button" data-js-theme-color="color-1" class="js-theme-color-item color-1">
+            </button>
+            <button type="button" data-js-theme-color="color-2" class="js-theme-color-item color-2">
+            </button>
+            <button type="button" data-js-theme-color="color-3" class="js-theme-color-item color-3">
+            </button>
+            <button type="button" data-js-theme-color="color-4" class="js-theme-color-item color-4">
+            </button>
+            <button type="button" data-js-theme-color="color-5" class="js-theme-color-item color-5">
+            </button>
+        </div>
+    </div>
+    <div class="style-switcher-item">
+      <div class="form-check form-switch">
+        <input class="form-check-input js-dark-mode" type="checkbox" role="switch" id="dark-mode">
+        <label class="form-check-label" for="dark-mode">Dark Mode</label>
+      </div>
+    </div>
+      
+    <div class="style-switcher-item">
+      <div class="form-check form-switch">
+        <input class="form-check-input js-glass-effect" type="checkbox" role="switch" id="glass-effect">
+        <label class="form-check-label" for="glass-effect">Glass Effect</label>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>  
+  <script src="js/TutMall.js"></script>
+</body>
+</html>
